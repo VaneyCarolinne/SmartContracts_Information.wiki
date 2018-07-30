@@ -1,0 +1,18 @@
+Es una app que no depende de un sistema central para mantenerse, en este punto dicha aplicación depende de los usuarios que la usan.
+
+> **La aplicación descentralizada puede ser una app móvil o una aplicación web que interactúa con un contrato inteligente para llevar a cabo su función.**
+
+_Si recordamos de forma breve lo que era un contrato inteligente o smart contract, diremos que es un programa informático que se ejecuta a sí mismo cuando se cumplen las condiciones que fueron programadas en su código._
+
+![App Tradicional vs Dapps](https://miethereum.com/wp-content/uploads/2018/02/Arquitectura-App-vs-DApp.jpg)
+
+Para la realización del pago con las Dapp no se necesitan hacer integraciones adicionales para su tramite como, paypal, visa, etc. Ya que existe la posibilidad del usuario enviar y recibir fondos expresados en Ether , la criptomoneda de ethereum; de una forma directa y con comisiones prácticamente nulas.
+
+Con las Dapps no necesitas registrarte con una cuenta de usuario al momento que te creas una llave pública y una llave privada con la blockchain de ethereum solo necesitas vincular esa cadena de bloques con alguna Dapp y ya tendrías tu funcionamiento con la aplicación descentralizada a través de tu blockchain.
+
+**Ejemplo de creación de cuenta de llave pública y privada:**
+_Las Wallets de ethereum._
+
+En la Distribución de datos se almacenan en una blockchain (Cadena de bloques), por lo tanto la información se hace inmutable al momento en que se guardan en estas cadenas de bloques ya no hay vuelta atrás, no se pueden actualizar, ni borrar. 
+
+![Arquitectura](https://miethereum.com/wp-content/uploads/2018/02/Dapp-funcionamiento.png)
