@@ -22,3 +22,17 @@ En la Distribución de datos se almacenan en una blockchain (Cadena de bloques),
 
 
 Para la seguridad de los datos en la cadena de bloques lo maneja de forma encriptada, lo que lo hace ilegibles para cualquier persona excepto para sus propietarios. _Además, el carácter distribuido de la blockchain hace que esos datos residan en cada ordenador de la red Ethereum, por lo que si desaparecen de un ordenador, existen muchas otras “copias de seguridad”._
+
+Desventaja:
+
+De igual manera como única desventaja hasta ahora, es lo costoso que puede resultar almacenar toda esta cantidad de información (en Megabytes), en una cadena de bloques.  
+
+Inspección de código libre:
+
+_Con las ÐApps, los usuarios pueden estar tranquilos ya que pueden inspeccionar tanto el código del frontend como el código del contrato inteligente basado en Ethereum, que funciona como backend o servidor._
+
+De esta manera se puede verificar que no hay fallos en el contrato inteligente y de esta forma el usuario valida que su información está completamente protegida en la Dapp.
+
+# Características de Una Dapp:
+
+
