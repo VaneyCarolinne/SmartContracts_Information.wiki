@@ -14,8 +14,11 @@ Con las Dapps no necesitas registrarte con una cuenta de usuario al momento que 
 **Ejemplo de creación de cuenta de llave pública y privada:**
 _Las Wallets de ethereum._
 
-En la Distribución de datos se almacenan en una blockchain (Cadena de bloques), por lo tanto la información se hace inmutable al momento en que se guardan en estas cadenas de bloques ya no hay vuelta atrás, no se pueden actualizar, ni borrar. 
+En la Distribución de datos se almacenan en una blockchain (Cadena de bloques), por lo tanto la información se hace inmutable. Al momento en que se guardan en estas cadenas de bloques ya no hay vuelta atrás, no se pueden actualizar, ni borrar. 
 
 
 `Arquitectura Dapps`
 ![Arquitectura](https://miethereum.com/wp-content/uploads/2018/02/Dapp-funcionamiento.png)
+
+
+Para la seguridad de los datos en la cadena de bloques lo maneja de forma encriptada, lo que lo hace ilegibles para cualquier persona excepto para sus propietarios. _Además, el carácter distribuido de la blockchain hace que esos datos residan en cada ordenador de la red Ethereum, por lo que si desaparecen de un ordenador, existen muchas otras “copias de seguridad”._
