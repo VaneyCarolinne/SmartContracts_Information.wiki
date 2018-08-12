@@ -56,3 +56,40 @@ Estas criptodivisas o tokens son con los que los mineros serán recompensados y 
 
 [POW and POS](https://www.youtube.com/watch?v=M3EFi_POhps&t=12s)
 
+### TIPOS DE ÐAPPS
+
+> Esta clasificación de las aplicaciones descentralizadas la haremos en base a si poseen su propia blockchain o si bien utilizan la cadena de bloques de otra ÐApp.
+
+Según este criterio podríamos diferenciar tres tipos de ÐApps:
+
+Aplicaciones descentralizadas de tipo I
+Estas son las que tendrían su propia cadena de bloques independiente.
+
+En este caso, y como ya hemos visto en el apartado anterior, Ethereum sería una de estas ÐApps, aunque la más famosa dentro del mundo de las criptomonedas sea Bitcoin. Litecoin, Dash, Monero y muchas otras “altcoins” también entrarían dentro de esta clasificación.
+
+Aplicaciones descentralizadas de tipo II
+La característica principal de las ÐApps de tipo II es que utilizan la blockchain de una aplicación descentralizada tipo I en vez de tener ellas una propia. Este tipo de ÐApps son protocolos que funcionan ya sea con sus propios tokens o con los tokens de la blockchain en la que operan.
+
+Un ejemplo de este tipo de ÐApps sería Omni Layer. Esta aplicación descentralizada está construida sobre la cadena de bloques de Bitcoin y es una plataforma que sirve para la creación y el comercio de activos digitales y criptomonedas. Al actuar sobre la blockchain de Bitcoin, las transacciones de Omni son también transacciones de Bitcoin.
+
+Otro ejemplo de ÐApp de tipo II, esta vez basado en la cadena de bloques de Ethereum, sería el de Raiden Network.
+
+Esta plataforma ofrece una solución de escalabilidad dentro de la red Ethereum a la hora de permitir pagos casi instantáneos y de bajo coste. La idea principal de Raiden Network es aprovechar una red de canales de pago que permitan transferir de forma segura el valor sin necesidad de implicar a la blockchain de Ethereum en cada transferencia, lo cual multiplicaría su velocidad.
+
+Aplicaciones descentralizadas de tipo III
+Por último, las ÐApps de tipo III serían las que utilizan el protocolo de una aplicación descentralizada de tipo II como las que acabamos de ver.
+
+Estas aplicaciones, también funcionan con sus propios tokens digitales o bien con los de las ÐApps en las que se basan, al igual que pasaba con las ÐApps de tipo II.
+
+Una ÐApp de tipo III podría ser Safe Network, que utiliza el protocolo de Omni Layer (una ÐApp tipo II) para emitir su propia criptomoneda -el Safecoin-, que a su vez puede utilizarse para adquirir almacenamiento distribuido de archivos, por ejemplo.
+
+O continuando con el ejemplo de Raiden Network, una ÐApp de tipo III en ese caso sería µRaiden (leído como ‘Micro Raiden’).
+
+Donde Raiden Network busca permitir transferencias a través de una red de canales de pago bidireccionales, esta ÐApp hace las funciones de realizar micropagos a través de canales de pago unidireccionales.
+
+Para terminar de entender al 100% los tipos de ÐApps pondremos un símil más conocido por todos en nuestro día a día:
+
+Una ÐApp de tipo I podría ser el equivalente a un sistema operativo de un ordenador. El sistema operativo se podría decir que es la base sobre todo lo que se puede hacer en el ordenador. Algunos de los que nos pueden venir a la cabeza son Windows, Mac OS o Linux, y para dispositivos móviles, Android o iOS.
+Una ÐApp de tipo II sería el equivalente a un programa con un propósito general, como por ejemplo un procesador de texto (Word), un gestor de hojas de cálculo (Excel) o un un sistema de sincronización de archivos como Dropbox.
+Y para finalizar, una ÐApp de tipo III sería lo mismo que una solución de software especializada para ese procesador de texto, ese gestor de hojas de cálculo o ese sistema de sincronización de archivos. En otras palabras y siguiendo el ejemplo anterior, una ÐApp de tipo III sería una especie de plugin o herramienta que añada algún tipo de servicio añadido a Word, Excel o Dropbox.
+
