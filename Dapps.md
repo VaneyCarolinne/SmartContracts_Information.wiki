@@ -35,4 +35,24 @@ De esta manera se puede verificar que no hay fallos en el contrato inteligente y
 
 # Características de Una Dapp:
 
+Son descentralizadas, implementadas y compartidas como código abierto y su arquitectura se hace sobre una blockchain.
+
+Si la información estará almacenada en blockchains cada información debe ser verificada por medio de un protocolo que actúe como prueba de que esas verificaciones son llevadas a cabo.
+
+Este protocolo puede estar basado en el algoritmo Prueba de Trabajo (‘Proof of Work’, PoW) o el de Prueba de Participación (‘Proof of Stake’, PoS).
+
+Este hecho nos lleva a la conclusión de tres cosas:
+
+-Mineros / Validadores de bloques
+Si la ÐApp funciona según un algoritmo criptográfico PoW o PoS para la validación de sus bloques, significa que también hay mineros o validadores que realizan ese trabajo.
+
+-Recompensa para los mineros
+Estos mineros necesitan recompensas por su trabajo realizado. Estas recompensas se dan en criptomonedas o tokens.
+
+-Criptomonedas / Tokens
+Por validar bloques en la ÐApp se generan esas criptomonedas o tokens, que pueden ser los propios de esa misma ÐApp o los de la plataforma sobre la que está construida (en el caso de una ÐApp construida sobre Ethereum, la recompensa se daría en Ether).
+
+Estas criptodivisas o tokens son con los que los mineros serán recompensados y los cuales servirán para intercambiar valor dentro de la aplicación.
+
+[POW and POS](https://www.youtube.com/watch?v=M3EFi_POhps&t=12s)
 
